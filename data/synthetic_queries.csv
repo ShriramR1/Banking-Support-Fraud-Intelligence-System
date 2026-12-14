@@ -1,0 +1,178 @@
+query_text,intent,template
+"Urgent - there is a debit of ₹2,300 in my statement that I never authorised",Fraud,syn::Fraud::There is a debit of {amt} in m
+"There is a debit of ₹7,800 in my statement that I never authorised Kindly advise.",Fraud,syn::Fraud::There is a debit of {amt} in m
+"Hello, there is a debit of ₹2,300 in my statement that I never authorised",Fraud,syn::Fraud::There is a debit of {amt} in m
+"Please help: Someone withdrew ₹10,000 from my account and I did not do it Kindly advise.",Fraud,syn::Fraud::Someone withdrew {amt} from my
+"Urgent - Someone withdrew ₹10,000 from my account and I did not do it Please help.",Fraud,syn::Fraud::Someone withdrew {amt} from my
+"Please help: someone withdrew ₹10,000 from my account and I did not do it Waiting for your reply.",Fraud,syn::Fraud::Someone withdrew {amt} from my
+Urgent - My card was used in Singapore but I have not left the country.,Fraud,syn::Fraud::My card was used in {city} but
+"Sir/Madam, My card was used in Singapore but I have not left the country",Fraud,syn::Fraud::My card was used in {city} but
+"Hi, My card was used in Dubai but I have not left the country Kindly advise.",Fraud,syn::Fraud::My card was used in {city} but
+"Urgent - I think my account is hacked, money of ₹18,500 is gone",Fraud,"syn::Fraud::I think my account is hacked, "
+"Please help: i think my account is hacked, money of ₹64,000 is gone This is really worrying.",Fraud,"syn::Fraud::I think my account is hacked, "
+"I think my account is hacked, money of ₹32,000 is gone",Fraud,"syn::Fraud::I think my account is hacked, "
+"A stranger asked for my OTP and now ₹10,000 is missing Waiting for your reply.",Fraud,syn::Fraud::A stranger asked for my OTP an
+"Hi, A stranger asked for my OTP and now ₹2,300 is missing Waiting for your reply.",Fraud,syn::Fraud::A stranger asked for my OTP an
+"Hi, A stranger asked for my OTP and now ₹32,000 is missing This is really worrying.",Fraud,syn::Fraud::A stranger asked for my OTP an
+"Urgent - I got a phishing link, clicked it, and ₹18,500 was debited Kindly advise.",Fraud,"syn::Fraud::I got a phishing link, clicked"
+"Urgent - i got a phishing link, clicked it, and ₹7,800 was debited Please help.",Fraud,"syn::Fraud::I got a phishing link, clicked"
+"Urgent - I got a phishing link, clicked it, and ₹64,000 was debited",Fraud,"syn::Fraud::I got a phishing link, clicked"
+"My phone lost network suddenly and then ₹32,000 was transferred, is this a SIM swap? Waiting for your reply.",Fraud,syn::Fraud::My phone lost network suddenly
+"Hi, my phone lost network suddenly and then ₹32,000 was transferred, is this a SIM swap? Kindly advise.",Fraud,syn::Fraud::My phone lost network suddenly
+"Urgent - My phone lost network suddenly and then ₹32,000 was transferred, is this a SIM swap? This is really worrying.",Fraud,syn::Fraud::My phone lost network suddenly
+"Hi, several small payments keep appearing on my card that I did not make This is really worrying.",Fraud,syn::Fraud::Several small payments keep ap
+Please help: Several small payments keep appearing on my card that I did not make Kindly advise.,Fraud,syn::Fraud::Several small payments keep ap
+Several small payments keep appearing on my card that I did not make,Fraud,syn::Fraud::Several small payments keep ap
+"Sir/Madam, please block my card immediately, there is a fraudulent charge of ₹1,20,000",Fraud,syn::Fraud::Please block my card immediate
+"Please block my card immediately, there is a fraudulent charge of ₹7,800 Please help.",Fraud,syn::Fraud::Please block my card immediate
+"Hello, Please block my card immediately, there is a fraudulent charge of ₹2,300 Please help.",Fraud,syn::Fraud::Please block my card immediate
+"Sir/Madam, A caller pretending to be from the bank asked for my card PIN This is really worrying.",Fraud,syn::Fraud::A caller pretending to be from
+Please help: A caller pretending to be from the bank asked for my card PIN Waiting for your reply.,Fraud,syn::Fraud::A caller pretending to be from
+"Hi, A caller pretending to be from the bank asked for my card PIN Please help.",Fraud,syn::Fraud::A caller pretending to be from
+Urgent - unknown UPI collect request of ₹499 was approved without my knowledge Kindly advise.,Fraud,syn::Fraud::Unknown UPI collect request of
+"Unknown UPI collect request of ₹7,800 was approved without my knowledge.",Fraud,syn::Fraud::Unknown UPI collect request of
+"Hi, Unknown UPI collect request of ₹10,000 was approved without my knowledge Kindly advise.",Fraud,syn::Fraud::Unknown UPI collect request of
+"Hi, My debit card was cloned and used in New York",Fraud,syn::Fraud::My debit card was cloned and u
+my debit card was cloned and used in London Kindly advise.,Fraud,syn::Fraud::My debit card was cloned and u
+Urgent - My debit card was cloned and used in Dubai,Fraud,syn::Fraud::My debit card was cloned and u
+Urgent - How do I check the status of my loan application? Kindly advise.,Loan,syn::Loan::How do I check the status of m
+Please help: How do I check the status of my loan application? Please help.,Loan,syn::Loan::How do I check the status of m
+"Sir/Madam, How do I check the status of my loan application?",Loan,syn::Loan::How do I check the status of m
+"Urgent - My home loan disbursement is delayed, what is going on? Please help.",Loan,syn::Loan::My home loan disbursement is d
+"my home loan disbursement is delayed, what is going on?.",Loan,syn::Loan::My home loan disbursement is d
+"Please help: my home loan disbursement is delayed, what is going on?",Loan,syn::Loan::My home loan disbursement is d
+Urgent - What documents are needed for a personal loan?,Loan,syn::Loan::What documents are needed for 
+"Sir/Madam, What documents are needed for a personal loan? Kindly advise.",Loan,syn::Loan::What documents are needed for 
+Urgent - What documents are needed for a personal loan? Kindly advise.,Loan,syn::Loan::What documents are needed for 
+Please help: Why is the interest on my car loan higher than quoted?,Loan,syn::Loan::Why is the interest on my car 
+why is the interest on my car loan higher than quoted? This is really worrying.,Loan,syn::Loan::Why is the interest on my car 
+"Hello, Why is the interest on my car loan higher than quoted? Waiting for your reply.",Loan,syn::Loan::Why is the interest on my car 
+Urgent - Can I prepay part of my home loan without penalty?,Loan,syn::Loan::Can I prepay part of my home l
+Urgent - Can I prepay part of my home loan without penalty? Waiting for your reply.,Loan,syn::Loan::Can I prepay part of my home l
+can I prepay part of my home loan without penalty? Please help.,Loan,syn::Loan::Can I prepay part of my home l
+i was charged EMI twice for the same month,Loan,syn::Loan::I was charged EMI twice for th
+"Sir/Madam, I was charged EMI twice for the same month Kindly advise.",Loan,syn::Loan::I was charged EMI twice for th
+Urgent - I was charged EMI twice for the same month Waiting for your reply.,Loan,syn::Loan::I was charged EMI twice for th
+"Sir/Madam, What CIBIL score do I need for a business loan?",Loan,syn::Loan::What CIBIL score do I need for
+"Hello, what CIBIL score do I need for a business loan? Please help.",Loan,syn::Loan::What CIBIL score do I need for
+"Hi, How long does loan approval take for salaried applicants? This is really worrying.",Loan,syn::Loan::How long does loan approval ta
+how long does loan approval take for salaried applicants?,Loan,syn::Loan::How long does loan approval ta
+"Hi, how long does loan approval take for salaried applicants? Kindly advise.",Loan,syn::Loan::How long does loan approval ta
+"Sir/Madam, I want to close my loan early, what is the foreclosure process?",Loan,"syn::Loan::I want to close my loan early,"
+"I want to close my loan early, what is the foreclosure process? This is really worrying.",Loan,"syn::Loan::I want to close my loan early,"
+"I want to close my loan early, what is the foreclosure process? Kindly advise.",Loan,"syn::Loan::I want to close my loan early,"
+Please help: my loan was rejected and I want to know the reason,Loan,syn::Loan::My loan was rejected and I wan
+Please help: My loan was rejected and I want to know the reason.,Loan,syn::Loan::My loan was rejected and I wan
+Urgent - My loan was rejected and I want to know the reason,Loan,syn::Loan::My loan was rejected and I wan
+Can I get a moratorium on my EMI because I lost my income?.,Loan,syn::Loan::Can I get a moratorium on my E
+"Sir/Madam, Can I get a moratorium on my EMI because I lost my income?",Loan,syn::Loan::Can I get a moratorium on my E
+Please help: Can I get a moratorium on my EMI because I lost my income?,Loan,syn::Loan::Can I get a moratorium on my E
+"Hi, what is the maximum amount I can borrow for my studies?.",Loan,syn::Loan::What is the maximum amount I c
+"Hi, what is the maximum amount I can borrow for my studies? Please help.",Loan,syn::Loan::What is the maximum amount I c
+"Sir/Madam, What is the maximum amount I can borrow for my studies?",Loan,syn::Loan::What is the maximum amount I c
+My KYC is pending and my account has been restricted,KYC,syn::KYC::My KYC is pending and my accou
+Please help: my KYC is pending and my account has been restricted.,KYC,syn::KYC::My KYC is pending and my accou
+Urgent - How can I update my address in KYC? Kindly advise.,KYC,syn::KYC::How can I update my address in
+"Sir/Madam, how can I update my address in KYC? This is really worrying.",KYC,syn::KYC::How can I update my address in
+how can I update my address in KYC? Waiting for your reply.,KYC,syn::KYC::How can I update my address in
+"Hi, video verification keeps failing on my phone Please help.",KYC,syn::KYC::Video verification keeps faili
+video verification keeps failing on my phone This is really worrying.,KYC,syn::KYC::Video verification keeps faili
+Video verification keeps failing on my phone Kindly advise.,KYC,syn::KYC::Video verification keeps faili
+which documents are accepted as address proof?.,KYC,syn::KYC::Which documents are accepted a
+Which documents are accepted as address proof? This is really worrying.,KYC,syn::KYC::Which documents are accepted a
+"Sir/Madam, Which documents are accepted as address proof? Waiting for your reply.",KYC,syn::KYC::Which documents are accepted a
+"Urgent - my PAN and Aadhaar details do not match, what should I do?",KYC,syn::KYC::My PAN and Aadhaar details do 
+"Hello, my PAN and Aadhaar details do not match, what should I do? This is really worrying.",KYC,syn::KYC::My PAN and Aadhaar details do 
+"Sir/Madam, My PAN and Aadhaar details do not match, what should I do? This is really worrying.",KYC,syn::KYC::My PAN and Aadhaar details do 
+When is my periodic KYC refresh due?,KYC,syn::KYC::When is my periodic KYC refres
+"Sir/Madam, When is my periodic KYC refresh due?",KYC,syn::KYC::When is my periodic KYC refres
+"Hi, When is my periodic KYC refresh due? Waiting for your reply.",KYC,syn::KYC::When is my periodic KYC refres
+I changed my mobile number and need to update it for KYC Please help.,KYC,syn::KYC::I changed my mobile number and
+"Sir/Madam, i changed my mobile number and need to update it for KYC Waiting for your reply.",KYC,syn::KYC::I changed my mobile number and
+Urgent - I changed my mobile number and need to update it for KYC This is really worrying.,KYC,syn::KYC::I changed my mobile number and
+Why was my account frozen for missing KYC documents?.,KYC,syn::KYC::Why was my account frozen for 
+"Hi, why was my account frozen for missing KYC documents? Kindly advise.",KYC,syn::KYC::Why was my account frozen for 
+Urgent - Why was my account frozen for missing KYC documents? Please help.,KYC,syn::KYC::Why was my account frozen for 
+Please help: do NRIs need to redo KYC every year?,KYC,syn::KYC::Do NRIs need to redo KYC every
+Please help: Do NRIs need to redo KYC every year? Kindly advise.,KYC,syn::KYC::Do NRIs need to redo KYC every
+"Hello, do NRIs need to redo KYC every year? This is really worrying.",KYC,syn::KYC::Do NRIs need to redo KYC every
+"Hi, Can I complete KYC without visiting the branch?",KYC,syn::KYC::Can I complete KYC without vis
+"Hi, Can I complete KYC without visiting the branch?.",KYC,syn::KYC::Can I complete KYC without vis
+"Hello, I submitted my Aadhaar but it still shows KYC incomplete",KYC,syn::KYC::I submitted my Aadhaar but it 
+Please help: I submitted my Aadhaar but it still shows KYC incomplete.,KYC,syn::KYC::I submitted my Aadhaar but it 
+"Hello, I submitted my Aadhaar but it still shows KYC incomplete Kindly advise.",KYC,syn::KYC::I submitted my Aadhaar but it 
+"Hello, What is full KYC versus simplified KYC?",KYC,syn::KYC::What is full KYC versus simpli
+What is full KYC versus simplified KYC?.,KYC,syn::KYC::What is full KYC versus simpli
+"Sir/Madam, What is full KYC versus simplified KYC?",KYC,syn::KYC::What is full KYC versus simpli
+"Sir/Madam, i cannot log in to net banking, it says my account is locked",Account Access,syn::Account Access::I cannot log in to net banking
+"Hello, I cannot log in to net banking, it says my account is locked Waiting for your reply.",Account Access,syn::Account Access::I cannot log in to net banking
+"Hello, I cannot log in to net banking, it says my account is locked Kindly advise.",Account Access,syn::Account Access::I cannot log in to net banking
+Urgent - How do I reset my mobile banking password? Please help.,Account Access,syn::Account Access::How do I reset my mobile banki
+Urgent - How do I reset my mobile banking password? Waiting for your reply.,Account Access,syn::Account Access::How do I reset my mobile banki
+how do I reset my mobile banking password? This is really worrying.,Account Access,syn::Account Access::How do I reset my mobile banki
+Please help: my ATM PIN is blocked after wrong attempts Waiting for your reply.,Account Access,syn::Account Access::My ATM PIN is blocked after wr
+My ATM PIN is blocked after wrong attempts This is really worrying.,Account Access,syn::Account Access::My ATM PIN is blocked after wr
+Please help: My ATM PIN is blocked after wrong attempts Kindly advise.,Account Access,syn::Account Access::My ATM PIN is blocked after wr
+"Hello, The app does not show my latest transactions This is really worrying.",Account Access,syn::Account Access::The app does not show my lates
+"Hi, The app does not show my latest transactions Waiting for your reply.",Account Access,syn::Account Access::The app does not show my lates
+"Hello, The app does not show my latest transactions.",Account Access,syn::Account Access::The app does not show my lates
+Urgent - my NEFT payment has not reached the beneficiary yet.,Account Access,syn::Account Access::My NEFT payment has not reache
+Please help: my NEFT payment has not reached the beneficiary yet,Account Access,syn::Account Access::My NEFT payment has not reache
+Urgent - my NEFT payment has not reached the beneficiary yet,Account Access,syn::Account Access::My NEFT payment has not reache
+"Hello, How do I add a nominee or joint holder to my savings account? Please help.",Account Access,syn::Account Access::How do I add a nominee or join
+How do I add a nominee or joint holder to my savings account? Please help.,Account Access,syn::Account Access::How do I add a nominee or join
+"Hello, How do I add a nominee or joint holder to my savings account?.",Account Access,syn::Account Access::How do I add a nominee or join
+"Sir/Madam, My salary has not been credited yet this month Waiting for your reply.",Account Access,syn::Account Access::My salary has not been credite
+Urgent - My salary has not been credited yet this month Waiting for your reply.,Account Access,syn::Account Access::My salary has not been credite
+my salary has not been credited yet this month Please help.,Account Access,syn::Account Access::My salary has not been credite
+"Hi, I want to close my savings account Waiting for your reply.",Account Access,syn::Account Access::I want to close my savings acc
+I want to close my savings account,Account Access,syn::Account Access::I want to close my savings acc
+Please help: I want to close my savings account,Account Access,syn::Account Access::I want to close my savings acc
+"Hello, cheque got bounced even though my balance was sufficient Please help.",Account Access,syn::Account Access::Cheque got bounced even though
+"Hi, Cheque got bounced even though my balance was sufficient",Account Access,syn::Account Access::Cheque got bounced even though
+"Hi, Cheque got bounced even though my balance was sufficient Please help.",Account Access,syn::Account Access::Cheque got bounced even though
+"Hi, My fixed deposit matured but the money is not in my account Please help.",Account Access,syn::Account Access::My fixed deposit matured but t
+Please help: my fixed deposit matured but the money is not in my account.,Account Access,syn::Account Access::My fixed deposit matured but t
+My fixed deposit matured but the money is not in my account This is really worrying.,Account Access,syn::Account Access::My fixed deposit matured but t
+why is my account showing a negative balance?,Account Access,syn::Account Access::Why is my account showing a ne
+Why is my account showing a negative balance?,Account Access,syn::Account Access::Why is my account showing a ne
+Urgent - why is my account showing a negative balance?.,Account Access,syn::Account Access::Why is my account showing a ne
+Please help: I am not receiving OTP on my registered mobile for login This is really worrying.,Account Access,syn::Account Access::I am not receiving OTP on my r
+"Hi, i am not receiving OTP on my registered mobile for login",Account Access,syn::Account Access::I am not receiving OTP on my r
+Urgent - I am not receiving OTP on my registered mobile for login Please help.,Account Access,syn::Account Access::I am not receiving OTP on my r
+what are your branch timings? This is really worrying.,General,syn::General::What are your branch timings?
+Urgent - What are your branch timings? Waiting for your reply.,General,syn::General::What are your branch timings?
+"Sir/Madam, what are your branch timings? Kindly advise.",General,syn::General::What are your branch timings?
+"Hi, hello, can someone help me? This is really worrying.",General,"syn::General::Hello, can someone help me?"
+"Sir/Madam, Hello, can someone help me? Please help.",General,"syn::General::Hello, can someone help me?"
+"Hi, Hello, can someone help me? Waiting for your reply.",General,"syn::General::Hello, can someone help me?"
+"Thanks, that was helpful This is really worrying.",General,"syn::General::Thanks, that was helpful"
+"Sir/Madam, Thanks, that was helpful Waiting for your reply.",General,"syn::General::Thanks, that was helpful"
+"Hello, Thanks, that was helpful Kindly advise.",General,"syn::General::Thanks, that was helpful"
+"Sir/Madam, where is the nearest branch to me?",General,syn::General::Where is the nearest branch to
+Where is the nearest branch to me? Kindly advise.,General,syn::General::Where is the nearest branch to
+Where is the nearest branch to me?.,General,syn::General::Where is the nearest branch to
+What is the customer care number?.,General,syn::General::What is the customer care numb
+Please help: What is the customer care number?.,General,syn::General::What is the customer care numb
+what is the customer care number? This is really worrying.,General,syn::General::What is the customer care numb
+Please help: Do you have a savings account with a zero balance option? This is really worrying.,General,syn::General::Do you have a savings account 
+Urgent - Do you have a savings account with a zero balance option? Waiting for your reply.,General,syn::General::Do you have a savings account 
+"Hi, do you have a savings account with a zero balance option? This is really worrying.",General,syn::General::Do you have a savings account 
+Urgent - How can I give feedback about your service? Please help.,General,syn::General::How can I give feedback about 
+Urgent - How can I give feedback about your service?.,General,syn::General::How can I give feedback about 
+"Hi, how can I give feedback about your service?",General,syn::General::How can I give feedback about 
+Is the bank open on public holidays? Waiting for your reply.,General,syn::General::Is the bank open on public hol
+Is the bank open on public holidays?.,General,syn::General::Is the bank open on public hol
+"Sir/Madam, is the bank open on public holidays?",General,syn::General::Is the bank open on public hol
+"Hi, which languages does your support team speak? Kindly advise.",General,syn::General::Which languages does your supp
+Which languages does your support team speak? Kindly advise.,General,syn::General::Which languages does your supp
+Which languages does your support team speak? Waiting for your reply.,General,syn::General::Which languages does your supp
+"Sir/Madam, tell me about your credit card offers.",General,syn::General::Tell me about your credit card
+"Hello, Tell me about your credit card offers",General,syn::General::Tell me about your credit card
+Tell me about your credit card offers Please help.,General,syn::General::Tell me about your credit card
+Please help: Good morning,General,syn::General::Good morning
+"Sir/Madam, Good morning.",General,syn::General::Good morning
+Good morning Please help.,General,syn::General::Good morning
+"Hello, What are the charges for a demand draft? Please help.",General,syn::General::What are the charges for a dem
+"Hello, What are the charges for a demand draft? Kindly advise.",General,syn::General::What are the charges for a dem
+Urgent - what are the charges for a demand draft? Waiting for your reply.,General,syn::General::What are the charges for a dem

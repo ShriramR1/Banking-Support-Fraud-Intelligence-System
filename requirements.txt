@@ -1,0 +1,8 @@
+scipy
+pandas
+joblib
+faiss-cpu
+numpy
+pytest
+streamlit
+scikit-learn
